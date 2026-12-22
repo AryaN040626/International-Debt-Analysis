@@ -168,5 +168,3 @@ Keep database credentials private and avoid replacing tables after applying cons
 Python · Pandas · NumPy · PostgreSQL · SQLAlchemy · Plotly · Power BI · DAX · Power Query
 
 ---
-
-*Developed as part of the GUVI Master Data Science Program.*
